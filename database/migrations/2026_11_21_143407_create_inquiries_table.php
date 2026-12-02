@@ -6,20 +6,26 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     */
     public function up(): void
     {
         Schema::create('inquiries', function (Blueprint $table) {
             $table->id();
+            $table->string('type')->nullable(); // product, career, general, investor, media
+            $table->foreignId('product_id')->nullable()->constrained()->nullOnDelete();
+            $table->foreignId('job_id')->nullable()->constrained()->nullOnDelete();
+            $table->string('name');
+            $table->string('email');
+            $table->string('phone')->nullable();
+            $table->string('company')->nullable();
+            $table->string('subject')->nullable();
+            $table->text('message');
+            $table->string('status')->default('new'); // new, in_progress, resolved, closed
+            $table->text('admin_notes')->nullable();
+            $table->timestamp('responded_at')->nullable();
             $table->timestamps();
         });
     }
 
-    /**
-     * Reverse the migrations.
-     */
     public function down(): void
     {
         Schema::dropIfExists('inquiries');

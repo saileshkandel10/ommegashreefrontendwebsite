@@ -168,6 +168,13 @@ h1,h2,h3,h4 { font-family: Sora, system-ui, sans-serif; }
 .spin-slow { animation: rotateSlow 20s linear infinite; }
 .glow-border:hover { animation: borderGlow 2s ease-in-out infinite; }
 
+/* Reveal on scroll */
+.reveal-on-scroll { opacity: 0; transform: translateY(30px); transition: opacity .8s cubic-bezier(.4,0,.2,1), transform .8s cubic-bezier(.4,0,.2,1); }
+.reveal-on-scroll.revealed { opacity: 1; transform: translateY(0); }
+
+/* Count-up number */
+.count-up { font-variant-numeric: tabular-nums; }
+
 .reveal-on-scroll { opacity: 0; transform: translateY(30px); transition: all .8s cubic-bezier(.4,0,.2,1); }
 .reveal-on-scroll.visible { opacity: 1; transform: translateY(0); }
 

@@ -23,8 +23,10 @@
 
 <!-- trust strip -->
 <div style="display:flex;flex-wrap:wrap;gap:20px;padding:0 80px 72px">
+@php $trustDelay = 0; @endphp
 @foreach ([['GMP','cGMP compliant','European standards'],['ISO','ISO certified','Quality management'],['70+','Product licenses','Approved formulations'],['8+','Years of experience','Since 2075 BS']] as $t)
-<div style="flex:1 1 240px;background:#fff;border:1px solid #EBDDE1;border-radius:18px;padding:22px 24px;display:flex;gap:16px;align-items:center"><div style="width:44px;height:44px;border-radius:12px;background:#F9EBEF;color:#B3305A;display:flex;align-items:center;justify-content:center;font-family:Sora;font-weight:700;font-size:13px">{{ $t[0] }}</div><div><div style="font-weight:600">{{ $t[1] }}</div><div style="font-size:13px;color:#5A4E50">{{ $t[2] }}</div></div></div>
+<div class="trust-card reveal-on-scroll" style="flex:1 1 240px;background:#fff;border:1px solid #EBDDE1;border-radius:18px;padding:22px 24px;display:flex;gap:16px;align-items:center;animation-delay:{{ $trustDelay }}ms"><div style="width:44px;height:44px;border-radius:12px;background:#F9EBEF;color:#B3305A;display:flex;align-items:center;justify-content:center;font-family:Sora;font-weight:700;font-size:13px">{{ $t[0] }}</div><div><div style="font-weight:600">{{ $t[1] }}</div><div style="font-size:13px;color:#5A4E50">{{ $t[2] }}</div></div></div>
+@php $trustDelay += 150; @endphp
 @endforeach
 </div>
 
@@ -73,19 +75,175 @@ $departments = [
 </div>
 </div>
 
+<!-- GMP Section Heading -->
+<div style="padding:0 80px 20px">
+  <div style="color:#B3305A;font-weight:600;font-size:14px;letter-spacing:1.5px">GMP</div>
+  <h2 style="font-family:Sora;font-size:40px;margin:10px 0 0;color:#2E2627">Good Manufacturing Practice</h2>
+</div>
+
 <!-- GMP -->
-<div style="background:#1E4D63;color:#fff;padding:88px 80px;display:flex;flex-wrap:wrap;gap:64px;align-items:center">
-<div style="flex:1 1 440px;min-width:0">
-<div style="color:#F8D5E0;font-weight:600;font-size:14px;letter-spacing:1.5px">GMP</div>
-<h2 style="font-family:Sora;font-size:40px;line-height:1.15;margin:12px 0 18px">Good Manufacturing Practice, at every step.</h2>
-<p style="font-size:17px;line-height:1.7;color:#E6F0F5;margin:0">A Nepalese pharmaceutical company with a vision to be a global organization, working to cGMP guidelines and European standards.</p>
+<div id="gmp-section" style="position:relative;overflow:hidden;background:#1E4D63;color:#fff;padding:80px 80px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;border-radius:40px">
+  <div style="position:absolute;inset:0;z-index:0;pointer-events:none">
+    <div style="position:absolute;width:500px;height:500px;border-radius:50%;filter:blur(120px);background:#2C6580;left:-150px;top:-150px;opacity:.25;animation:gmp-blob 14s ease-in-out infinite alternate"></div>
+    <div style="position:absolute;width:450px;height:450px;border-radius:50%;filter:blur(120px);background:#B3305A;right:-120px;bottom:-180px;opacity:.15;animation:gmp-blob 14s ease-in-out infinite alternate-reverse;animation-delay:-7s"></div>
+    <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 30% 20%,rgba(44,101,128,.15),transparent 60%),radial-gradient(ellipse at 70% 80%,rgba(179,48,90,.1),transparent 50%);pointer-events:none"></div>
+  </div>
+  <div style="position:relative;z-index:1">
+    <div class="gmp-chips" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px" role="tablist" aria-label="GMP categories">
+      <button class="gmp-chip" data-index="0" role="tab" aria-selected="true">Quality Management</button>
+      <button class="gmp-chip" data-index="1" role="tab">Sanitation &amp; Hygiene</button>
+      <button class="gmp-chip" data-index="2" role="tab">Building &amp; Facilities</button>
+      <button class="gmp-chip" data-index="3" role="tab">Equipment</button>
+      <button class="gmp-chip" data-index="4" role="tab">Raw Materials</button>
+      <button class="gmp-chip" data-index="5" role="tab">Personnel</button>
+      <button class="gmp-chip" data-index="6" role="tab">Validation &amp; Qualification</button>
+      <button class="gmp-chip" data-index="7" role="tab">Complaints</button>
+    </div>
+
+    <div class="gmp-detail" style="padding:28px 32px;border:1px solid rgba(255,255,255,.08);border-radius:24px;background:linear-gradient(135deg,rgba(255,255,255,.06),rgba(255,255,255,.02));backdrop-filter:blur(12px);min-height:150px;position:relative;overflow:hidden;box-shadow:0 8px 32px rgba(0,0,0,.15),inset 0 1px 0 rgba(255,255,255,.05)">
+      <div style="position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,#2C6580,#B3305A);border-radius:4px 0 0 4px"></div>
+      <div class="gmp-detail-inner" style="animation:gmp-swap .5s cubic-bezier(.2,.7,.2,1)"></div>
+    </div>
+  </div>
+
+  <div style="position:relative;z-index:1;display:flex;justify-content:center">
+    <svg class="gmp-orb" viewBox="0 0 440 440" width="min(480px,100%)" role="img" aria-label="Interactive GMP compliance wheel with eight quality pillars">
+      <defs>
+        <linearGradient id="gmp-sg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#2C6580"/><stop offset="0.5" stop-color="#1E4D63"/><stop offset="1" stop-color="#B3305A"/>
+        </linearGradient>
+        <linearGradient id="gmp-ring1" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#2C6580"/><stop offset="1" stop-color="#B3305A"/>
+        </linearGradient>
+        <filter id="gmp-glow" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="4" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <radialGradient id="gmp-center" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#1E4D63"/><stop offset="1" stop-color="#0d2a36"/>
+        </radialGradient>
+      </defs>
+
+      <!-- Subtle grid pattern background -->
+      <pattern id="gmp-grid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+        <circle cx="20" cy="20" r="0.5" fill="#ffffff15"/>
+      </pattern>
+      <circle cx="220" cy="220" r="205" fill="url(#gmp-grid)" opacity="0.8"/>
+
+      <!-- Outer decorative rings -->
+      <circle cx="220" cy="220" r="205" fill="none" stroke="#ffffff12" stroke-width="1.5"/>
+      <circle cx="220" cy="220" r="185" fill="none" stroke="#ffffff0a" stroke-width="1"/>
+
+      <!-- Rotating rings -->
+      <g class="gmp-r1" filter="url(#gmp-glow)">
+        <circle cx="220" cy="220" r="192" fill="none" stroke="url(#gmp-ring1)" stroke-width="2" stroke-dasharray="4 16" opacity="0.9"/>
+      </g>
+      <g class="gmp-r2">
+        <circle cx="220" cy="220" r="160" fill="none" stroke="#2C6580" stroke-width="2.5" stroke-dasharray="24 24" opacity="0.8"/>
+      </g>
+      <circle cx="220" cy="220" r="125" fill="none" stroke="#ffffff12" stroke-width="1.5"/>
+
+      <!-- Rotating sweep -->
+      <path id="gmp-sweep" class="gmp-sw" d="M220 220L220 50A170 170 0 0 1 315 80Z" fill="#2C6580" opacity=".35"/>
+
+      <!-- Center seal -->
+      <g class="gmp-seal">
+        <circle cx="220" cy="220" r="72" fill="url(#gmp-center)" stroke="url(#gmp-sg)" stroke-width="2.5"/>
+        <circle cx="220" cy="220" r="62" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
+        <circle cx="220" cy="220" r="58" fill="none" stroke="url(#gmp-sg)" stroke-opacity=".6" stroke-width="0.8"/>
+        <text x="220" y="218" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="30" font-weight="300" letter-spacing="1">cGMP</text>
+        <text x="220" y="238" text-anchor="middle" fill="#fff" font-size="9" letter-spacing="4" font-family="Arial,sans-serif" opacity="1">COMPLIANT</text>
+      </g>
+
+      <!-- Numbered nodes at outer ring (where sweep points) -->
+      <g class="gmp-nd" data-index="0"><circle cx="412" cy="220" r="15" fill="#0d2a36" stroke="#ffffff25" stroke-width="1.5"/><text x="412" y="225">1</text></g>
+      <g class="gmp-nd" data-index="1"><circle cx="366" cy="366" r="15" fill="#0d2a36" stroke="#ffffff25" stroke-width="1.5"/><text x="366" y="372">2</text></g>
+      <g class="gmp-nd" data-index="2"><circle cx="220" cy="412" r="15" fill="#0d2a36" stroke="#ffffff25" stroke-width="1.5"/><text x="220" y="418">3</text></g>
+      <g class="gmp-nd" data-index="3"><circle cx="74" cy="366" r="15" fill="#0d2a36" stroke="#ffffff25" stroke-width="1.5"/><text x="74" y="372">4</text></g>
+      <g class="gmp-nd" data-index="4"><circle cx="28" cy="220" r="15" fill="#0d2a36" stroke="#ffffff25" stroke-width="1.5"/><text x="28" y="225">5</text></g>
+      <g class="gmp-nd" data-index="5"><circle cx="74" cy="74" r="15" fill="#0d2a36" stroke="#ffffff25" stroke-width="1.5"/><text x="74" y="80">6</text></g>
+      <g class="gmp-nd" data-index="6"><circle cx="220" cy="28" r="15" fill="#0d2a36" stroke="#ffffff25" stroke-width="1.5"/><text x="220" y="34">7</text></g>
+      <g class="gmp-nd" data-index="7"><circle cx="366" cy="74" r="15" fill="#0d2a36" stroke="#ffffff25" stroke-width="1.5"/><text x="366" y="80">8</text></g>
+    </svg>
+  </div>
 </div>
-<div style="flex:1 1 520px;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px">
-@foreach (['Quality Management','Sanitation and Hygiene','Building and Facilities','Equipment','Raw Materials','Personnel','Validation and Qualification','Complaints'] as $g)
-<div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:18px 20px;display:flex;gap:12px;align-items:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F8D5E0" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg><span style="font-size:15px;font-weight:500">{{ $g }}</span></div>
-@endforeach
-</div>
-</div>
+
+<style>
+@keyframes gmp-blob { to { transform:translate(60px,40px) scale(1.15); } }
+@keyframes gmp-spin { to { transform:rotate(360deg); } }
+@keyframes gmp-pulse { 0%,100% { transform:scale(1); } 50% { transform:scale(1.05); } }
+@keyframes gmp-swap { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+
+.gmp-r1 { transform-origin:220px 220px; animation:gmp-spin 40s linear infinite; }
+.gmp-r2 { transform-origin:220px 220px; animation:gmp-spin 26s linear infinite reverse; }
+.gmp-sw { transform-origin:220px 220px; animation:gmp-spin 6s linear infinite; }
+.gmp-seal { transform-origin:220px 220px; animation:gmp-pulse 3s ease-in-out infinite; }
+
+.gmp-chip { font:inherit; cursor:pointer; display:inline-flex; align-items:center; gap:10px; background:rgba(255,255,255,.04); color:#cfe0e3; border:1px solid rgba(255,255,255,.1); padding:12px 22px; border-radius:100px; font-size:.875rem; font-weight:500; transition:all .3s cubic-bezier(.4,0,.2,1); backdrop-filter:blur(4px); }
+.gmp-chip::before { content:""; width:8px; height:8px; border-radius:50%; background:rgba(255,255,255,.2); transition:all .3s; }
+.gmp-chip:hover { background:rgba(44,101,128,.3); border-color:#2C6580; color:#fff; transform:translateY(-2px); box-shadow:0 8px 24px rgba(44,101,128,.2); }
+.gmp-chip:hover::before { background:#2C6580; box-shadow:0 0 8px #2C6580; }
+.gmp-chip.active { background:linear-gradient(135deg,#2C6580,#1E4D63); border-color:#2C6580; color:#fff; transform:translateX(6px); box-shadow:0 12px 32px rgba(44,101,128,.3); }
+.gmp-chip.active::before { background:#fff; box-shadow:0 0 12px #fff,0 0 24px rgba(255,255,255,.3); }
+.gmp-chip:focus-visible { outline:2px solid #B3305A; outline-offset:2px; }
+
+.gmp-nd { cursor:pointer; }
+.gmp-nd circle { fill:#0d2a36; stroke:#ffffff25; stroke-width:1.5; transition:all .4s cubic-bezier(.4,0,.2,1); }
+.gmp-nd text { fill:#cfe0e3; font:600 13px 'Inter',system-ui,sans-serif; text-anchor:middle; pointer-events:none; transition:all .3s; }
+.gmp-nd:hover circle { fill:#2C6580; stroke:#fff; stroke-width:2.5; filter:drop-shadow(0 0 14px #2C6580); }
+.gmp-nd:hover text { fill:#fff; font-weight:700; }
+.gmp-nd.active circle { fill:#2C6580; stroke:#fff; stroke-width:2.5; filter:drop-shadow(0 0 18px #2C6580); }
+.gmp-nd.active text { fill:#fff; font-weight:700; }
+.gmp-nd:focus-visible circle { outline:2px solid #B3305A; outline-offset:2px; }
+
+.gmp-detail-inner { opacity:1; }
+.gmp-detail-inner > div { animation:gmp-swap .5s cubic-bezier(.2,.7,.2,1) both; }
+
+@media (max-width:860px) { 
+  #gmp-section { grid-template-columns:1fr; gap:40px; padding:60px 24px; border-radius:24px; }
+  .gmp-orb { width:100%; max-width:360px; }
+}
+@media (prefers-reduced-motion:reduce) { 
+  .gmp-r1,.gmp-r2,.gmp-seal,.gmp-blob,.gmp-sw { animation:none; } 
+  .gmp-chip:hover { transform:none; }
+  .gmp-nd:hover circle { transform:none; }
+}
+</style>
+
+<script>
+(function(){
+  var data = [
+    ["Quality Management", "A documented system that governs every batch, from procedures and audits to continuous improvement."],
+    ["Sanitation &amp; Hygiene", "Strict cleaning, gowning and contamination-control routines keep every production area clean."],
+    ["Building &amp; Facilities", "Purpose-designed cleanrooms, airflow and utilities that prevent mix-ups and cross-contamination."],
+    ["Equipment", "Calibrated, qualified and regularly maintained machinery that performs the same way every time."],
+    ["Raw Materials", "Every ingredient comes from approved suppliers and is tested and traced before it enters production."],
+    ["Personnel", "Trained, qualified people with clear responsibilities, kept current through ongoing training."],
+    ["Validation &amp; Qualification", "Processes, methods and systems are proven in writing to deliver consistent, reliable results."],
+    ["Complaints", "Every complaint is recorded, investigated and closed out, feeding back into better quality."]
+  ];
+  var chips = document.querySelectorAll('.gmp-chip');
+  var nodes = document.querySelectorAll('.gmp-nd');
+  var box = document.querySelector('.gmp-detail-inner');
+  var k = 0;
+
+  function show(i){
+    k = i;
+    chips.forEach(function(c,j){ c.classList.toggle('active', j===i); c.setAttribute('aria-selected', j===i); });
+    nodes.forEach(function(n,j){ n.classList.toggle('active', j===i); });
+    box.className = 'gmp-detail-inner'; void box.offsetWidth;
+    box.innerHTML = '<div style="font-family:Sora;font-size:2.25rem;color:#B3305A;line-height:1;font-weight:300">0' + (i+1) + '</div><h3 style="font-family:Sora;font-weight:300;font-size:1.5rem;margin:8px 0 8px;color:#fff">' + data[i][0] + '</h3><p style="color:#a9c0c5;font-size:.95rem;line-height:1.6">' + data[i][1] + '</p>';
+  }
+
+  // Auto-rotate: sweep animates via CSS, chips/nodes toggle via interval
+  var timer = setInterval(function(){ show((k+1)%8); }, 1400);
+
+  chips.forEach(function(c,i){ c.addEventListener('click', function(){ show(i); }); c.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); show(i); } }); });
+  nodes.forEach(function(n,i){ n.addEventListener('click', function(){ show(i); }); n.setAttribute('tabindex','0'); n.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); show(i); } }); });
+
+  show(0);
+})();
+</script>
 
 <!-- stats + video -->
 <div style="padding:88px 80px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
@@ -94,8 +252,11 @@ $departments = [
 <h2 style="font-family:Sora;font-size:36px;margin:0 0 12px;color:#2E2627">Company at a glance</h2>
 <p style="font-size:16px;line-height:1.7;color:#5A4E50;margin:0 0 28px">See how a Chitwan factory became one of Nepal's modern pharmaceutical manufacturers.</p>
 <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
+@php $statDelay = 0; @endphp
 @foreach ([['8+','Years of experience'],['100+','Dedicated team'],['70+','Product licenses'],['ISO','Certified']] as $s)
-<div style="background:#fff;border:1px solid #EBDDE1;border-radius:16px;padding:20px"><div style="font-family:Sora;font-weight:700;font-size:34px;color:#B3305A">{{ $s[0] }}</div><div style="font-size:14px;color:#5A4E50">{{ $s[1] }}</div></div>
+@php $target = preg_replace('/[^0-9]/', '', $s[0]); $suffix = str_replace($target, '', $s[0]); @endphp
+<div class="stat-card reveal-on-scroll" style="background:#fff;border:1px solid #EBDDE1;border-radius:16px;padding:20px;animation-delay:{{ $statDelay }}ms"><div class="stat-number count-up" data-target="{{ $target }}" data-suffix="{{ $suffix }}" style="font-family:Sora;font-weight:700;font-size:34px;color:#B3305A">0{{ $suffix }}</div><div style="font-size:14px;color:#5A4E50">{{ $s[1] }}</div></div>
+@php $statDelay += 150; @endphp
 @endforeach
 </div>
 </div>
