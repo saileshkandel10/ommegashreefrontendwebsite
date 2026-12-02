@@ -74,22 +74,22 @@ $news = [
 <div style="width:100%;max-width:1440px;margin:0 auto;background:#FBF8F9">
   <!-- page header -->
   <div style="background:#F9EBEF;padding:56px 80px 48px">
-    <div style="font-size:14px;color:#5A4E50;margin-bottom:20px"><a href="/" style="color:#BE3057;font-weight:600">Home</a> &nbsp;/&nbsp; Investment Relationship &nbsp;/&nbsp; News</div>
-    <div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px">NEWS</div>
+    <div style="font-size:14px;color:#5A4E50;margin-bottom:20px"><a href="/" style="color:#B3305A;font-weight:600">Home</a> &nbsp;/&nbsp; Investment Relationship &nbsp;/&nbsp; News</div>
+    <div style="color:#B3305A;font-weight:600;font-size:14px;letter-spacing:1.5px">NEWS</div>
     <h1 style="font-family:Sora;font-weight:700;font-size:56px;line-height:1.15;margin:10px 0 14px;color:#2E2627;letter-spacing:-1px">News</h1>
     <p style="font-size:18px;line-height:1.6;color:#5A4E50;margin:0;max-width:640px">Latest company announcements and media coverage of Om Megashree Pharmaceuticals.</p>
   </div>
 
   <!-- news grid -->
   <div style="padding:0 80px 72px">
-    <div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px;margin-bottom:12px">LATEST NEWS</div>
+    <div style="color:#B3305A;font-weight:600;font-size:14px;letter-spacing:1.5px;margin-bottom:12px">LATEST NEWS</div>
     <h2 style="font-family:Sora;font-size:36px;margin:0 0 28px;color:#2E2627">Recent news</h2>
     <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
       @foreach ($news as $n)
       <a href="{{ $n['url'] }}" target="_blank" style="display:block;background:#fff;border:1px solid #EBDDE1;border-radius:24px;overflow:hidden;text-decoration:none">
         <img src="/images/professional/news.jpg" alt="News post" style="width:100%;height:100%;object-fit:cover" onerror="this.src='/images/professional/news.jpg'">
         <div style="padding:24px">
-          <div style="font-size:12px;font-weight:600;color:#BE3057;letter-spacing:1px;margin-bottom:6px">News &middot; {{ $n['date'] }}</div>
+          <div style="font-size:12px;font-weight:600;color:#B3305A;letter-spacing:1px;margin-bottom:6px">News &middot; {{ $n['date'] }}</div>
           <div style="font-family:Sora;font-weight:600;font-size:20px;color:#2E2627;line-height:1.35;margin-bottom:10px">{{ $n['title'] }}</div>
           <div style="font-size:14px;line-height:1.7;color:#5A4E50">{{ $n['excerpt'] }}</div>
         </div>
@@ -99,3 +99,4 @@ $news = [
   </div>
 </div>
 @endsection
+

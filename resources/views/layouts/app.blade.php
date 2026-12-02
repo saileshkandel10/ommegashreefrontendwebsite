@@ -13,12 +13,12 @@
   .dropdown:hover .dropdown-menu{display:block}
   .dropdown-menu{display:none}
   .card-hover{transition:transform .2s,box-shadow .2s,border-color .2s}
-  .card-hover:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.06);border-color:#BE3057}
-  .btn-primary{background:#BE3057;color:#fff;padding:12px 28px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;display:inline-block;border:none;cursor:pointer}
-  .btn-outline{border:1.5px solid #BE3057;color:#BE3057;padding:11px 28px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;display:inline-block;background:transparent}
-  .btn-outline:hover{background:#BE3057;color:#fff}
+  .card-hover:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.06);border-color:#B3305A}
+  .btn-primary{background:#B3305A;color:#fff;padding:12px 28px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;display:inline-block;border:none;cursor:pointer}
+  .btn-outline{border:1.5px solid #B3305A;color:#B3305A;padding:11px 28px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;display:inline-block;background:transparent}
+  .btn-outline:hover{background:#B3305A;color:#fff}
   .form-input{width:100%;height:46px;border:1px solid #EBDDE1;border-radius:12px;padding:0 16px;font-size:14px;box-sizing:border-box;background:#FBF8F9;color:#5A4E50}
-  .form-input:focus{border-color:#BE3057;outline:none}
+  .form-input:focus{border-color:#B3305A;outline:none}
   .form-label{font-size:13px;font-weight:600;display:block;margin-bottom:6px;color:#5A4E50}
   img{max-width:100%;height:auto;display:block}
   .container{width:100%;max-width:1440px;margin:0 auto;padding:0 20px;box-sizing:border-box}
@@ -76,7 +76,7 @@
 </style>
 </head>
 <body style="margin:0;font-family:Inter,system-ui,sans-serif;color:#2E2627;background:#FBF8F9">
-<div style="background:#2B6684;color:#fff;font-size:13px;padding:10px 20px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center">
+<div style="background:#1E4D63;color:#fff;font-size:13px;padding:10px 20px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center">
   <div style="display:flex;gap:28px;flex-wrap:wrap;color:#fff"><a href="tel:+977015244310" style="color:#fff">01-5244310</a><a href="mailto:info@ommegashree.com" style="color:#fff">info@ommegashree.com</a></div>
   <div style="display:flex;gap:24px;align-items:center;color:#fff"><a href="https://nepal.pharmasoftwares.com/" style="color:#fff">SFA Login</a><a href="#" style="color:#fff">EN / नेपाली</a></div>
 </div>
@@ -122,14 +122,14 @@
   <a href="/contact" style="color:#2E2627">Contact</a>
 </nav>
   <button class="close-menu" style="display:none;background:none;border:none;color:#2E2627;font-size:24px;cursor:pointer;position:absolute;top:12px;right:16px">✕</button>
-  <div class="desktop-contact" style="display:flex;gap:12px;align-items:center"><a href="/contact" style="background:#BE3057;color:#fff;padding:13px 24px;border-radius:999px;font-weight:600;font-size:14px">Get in Touch</a></div>
+  <div class="desktop-contact" style="display:flex;gap:12px;align-items:center"><a href="/contact" style="background:#B3305A;color:#fff;padding:13px 24px;border-radius:999px;font-weight:600;font-size:14px">Get in Touch</a></div>
 </header>
 <main>@yield('content')</main>
 <!-- shared footer -->
-<div style="background:#2B6684;color:#E6F0F5;padding:64px 80px 32px">
+<div style="background:#1E4D63;color:#E6F0F5;padding:64px 80px 32px">
 <div style="display:flex;flex-wrap:wrap;gap:48px;justify-content:space-between">
 <div style="flex:1 1 260px"><div style="font-family:Sora;font-weight:700;font-size:20px;color:#fff;margin-bottom:12px">Om Megashree Pharmaceuticals Ltd.</div><div style="font-size:14px;line-height:1.7">स्वास्थ्य र राष्ट्रका लागि एक सङ्कल्प</div></div>
-<div style="flex:1 1 200px;font-size:14px;line-height:2"><div style="color:#fff;font-weight:600">Head Office</div>Lakhe Chaur Marg (House No. 480), New Baneshwor, Kathmandu-10<br><a href="#" style="color:#FFD3DE">Open in Maps</a></div>
+<div style="flex:1 1 200px;font-size:14px;line-height:2"><div style="color:#fff;font-weight:600">Head Office</div>Lakhe Chaur Marg (House No. 480), New Baneshwor, Kathmandu-10<br><a href="#" style="color:#F8D5E0">Open in Maps</a></div>
 <div style="flex:1 1 200px;font-size:14px;line-height:2"><div style="color:#fff;font-weight:600">Factory</div>Bharatpur-29, Jugedi, Chitwan, Nepal</div>
 <div style="flex:1 1 200px;font-size:14px;line-height:2"><div style="color:#fff;font-weight:600">Contact</div>01-5244310<br>info@ommegashree.com</div>
 <div style="flex:1 1 160px;font-size:14px;line-height:2"><div style="color:#fff;font-weight:600">Follow</div>Facebook · LinkedIn<br>Instagram · YouTube</div>
@@ -142,3 +142,4 @@
 </script>
 </body>
 </html>
+

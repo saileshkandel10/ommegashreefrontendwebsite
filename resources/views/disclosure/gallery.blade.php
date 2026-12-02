@@ -17,15 +17,15 @@ $gallery = [
 <div style="width:100%;max-width:1440px;margin:0 auto;background:#FBF8F9">
   <!-- page header -->
   <div style="background:#F9EBEF;padding:56px 80px 48px">
-    <div style="font-size:14px;color:#5A4E50;margin-bottom:20px"><a href="/" style="color:#BE3057;font-weight:600">Home</a> &nbsp;/&nbsp; Investment Relationship &nbsp;/&nbsp; Gallery</div>
-    <div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px">GALLERY</div>
+    <div style="font-size:14px;color:#5A4E50;margin-bottom:20px"><a href="/" style="color:#B3305A;font-weight:600">Home</a> &nbsp;/&nbsp; Investment Relationship &nbsp;/&nbsp; Gallery</div>
+    <div style="color:#B3305A;font-weight:600;font-size:14px;letter-spacing:1.5px">GALLERY</div>
     <h1 style="font-family:Sora;font-weight:700;font-size:56px;line-height:1.15;margin:10px 0 14px;color:#2E2627;letter-spacing:-1px">Gallery</h1>
     <p style="font-size:18px;line-height:1.6;color:#5A4E50;margin:0;max-width:640px">Company events, awards and facility photographs from Om Megashree Pharmaceuticals.</p>
   </div>
 
   <!-- gallery grid -->
   <div style="padding:0 80px 72px">
-    <div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px;margin-bottom:12px">GALLERY IMAGES</div>
+    <div style="color:#B3305A;font-weight:600;font-size:14px;letter-spacing:1.5px;margin-bottom:12px">GALLERY IMAGES</div>
     <h2 style="font-family:Sora;font-size:36px;margin:0 0 28px;color:#2E2627">Company gallery</h2>
     <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px">
       @foreach ($gallery as $g)
@@ -33,7 +33,7 @@ $gallery = [
         <img src="{{ $g['img'] }}" alt="{{ $g['title'] }}" style="width:100%;height:200px;object-fit:cover;display:block">
         <div style="padding:16px">
           <div style="font-family:Sora;font-weight:600;font-size:17px;color:#2E2627">{{ $g['title'] }}</div>
-          <div style="color:#BE3057;font-weight:600;font-size:13px;margin-top:6px">View full image →</div>
+          <div style="color:#B3305A;font-weight:600;font-size:13px;margin-top:6px">View full image →</div>
         </div>
       </a>
       @endforeach
@@ -41,3 +41,4 @@ $gallery = [
   </div>
 </div>
 @endsection
+

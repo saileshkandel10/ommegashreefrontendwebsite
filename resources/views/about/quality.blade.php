@@ -16,15 +16,15 @@ $society=[
 <div style="width:100%;max-width:1440px;margin:0 auto;background:#FBF8F9">
   <!-- page header -->
   <div style="background:#F9EBEF;padding:56px 80px 48px">
-    <div style="font-size:14px;color:#5A4E50;margin-bottom:20px"><a href="/" style="color:#BE3057;font-weight:600">Home</a> &nbsp;/&nbsp; About &nbsp;/&nbsp; Quality Policy</div>
-    <div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px">QUALITY POLICY</div>
+    <div style="font-size:14px;color:#5A4E50;margin-bottom:20px"><a href="/" style="color:#B3305A;font-weight:600">Home</a> &nbsp;/&nbsp; About &nbsp;/&nbsp; Quality Policy</div>
+    <div style="color:#B3305A;font-weight:600;font-size:14px;letter-spacing:1.5px">QUALITY POLICY</div>
     <h1 style="font-family:Sora;font-weight:700;font-size:56px;line-height:1.15;margin:10px 0 14px;color:#2E2627;letter-spacing:-1px">Commitment to Quality and Society</h1>
     <p style="font-size:18px;line-height:1.6;color:#5A4E50;margin:0;max-width:640px">Quality is the foundation of our operations. We are committed to product safety, efficacy, reliability, and continuous improvement.</p>
   </div>
 
   <!-- quality -->
   <div style="padding:0 80px 56px">
-    <div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px;margin-bottom:12px">OUR QUALITY COMMITMENT</div>
+    <div style="color:#B3305A;font-weight:600;font-size:14px;letter-spacing:1.5px;margin-bottom:12px">OUR QUALITY COMMITMENT</div>
     <h2 style="font-family:Sora;font-size:36px;margin:0 0 28px;color:#2E2627">Quality as a foundation</h2>
     <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
       @foreach ($quality as $q)
@@ -38,7 +38,7 @@ $society=[
 
   <!-- society -->
   <div style="background:#F9EBEF;padding:56px 80px">
-    <div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px;margin-bottom:12px">OUR SOCIETY COMMITMENT</div>
+    <div style="color:#B3305A;font-weight:600;font-size:14px;letter-spacing:1.5px;margin-bottom:12px">OUR SOCIETY COMMITMENT</div>
     <h2 style="font-family:Sora;font-size:36px;margin:0 0 28px;color:#2E2627">Giving back to society</h2>
     <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
       @foreach ($society as $s)
@@ -51,3 +51,4 @@ $society=[
   </div>
 </div>
 @endsection
+

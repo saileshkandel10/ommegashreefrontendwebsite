@@ -20,25 +20,25 @@ $downloads = [
 <div style="width:100%;max-width:1440px;margin:0 auto;background:#FBF8F9">
   <!-- page header -->
   <div style="background:#F9EBEF;padding:56px 80px 48px">
-    <div style="font-size:14px;color:#5A4E50;margin-bottom:20px"><a href="/" style="color:#BE3057;font-weight:600">Home</a> &nbsp;/&nbsp; Investment Relationship &nbsp;/&nbsp; Downloads</div>
-    <div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px">DOWNLOADS</div>
+    <div style="font-size:14px;color:#5A4E50;margin-bottom:20px"><a href="/" style="color:#B3305A;font-weight:600">Home</a> &nbsp;/&nbsp; Investment Relationship &nbsp;/&nbsp; Downloads</div>
+    <div style="color:#B3305A;font-weight:600;font-size:14px;letter-spacing:1.5px">DOWNLOADS</div>
     <h1 style="font-family:Sora;font-weight:700;font-size:56px;line-height:1.15;margin:10px 0 14px;color:#2E2627;letter-spacing:-1px">Downloads</h1>
     <p style="font-size:18px;line-height:1.6;color:#5A4E50;margin:0;max-width:640px">Reports, prospectus, bulletins and financial documents of Om Megashree Pharmaceuticals.</p>
   </div>
 
   <!-- downloads list -->
   <div style="padding:0 80px 72px">
-    <div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px;margin-bottom:12px">AVAILABLE DOCUMENTS</div>
+    <div style="color:#B3305A;font-weight:600;font-size:14px;letter-spacing:1.5px;margin-bottom:12px">AVAILABLE DOCUMENTS</div>
     <h2 style="font-family:Sora;font-size:36px;margin:0 0 28px;color:#2E2627">Downloads</h2>
     <div style="display:flex;flex-direction:column;gap:14px">
       @foreach ($downloads as $d)
       <a href="{{ $d['url'] }}" target="_blank" style="display:flex;gap:24px;align-items:center;background:#fff;border:1px solid #EBDDE1;border-radius:20px;padding:20px 28px;text-decoration:none">
         <div style="flex:none;width:160px">
           <div style="font-family:Sora;font-weight:600;font-size:17px;color:#2E2627">{{ $d['title'] }}</div>
-          <div style="font-size:12px;color:#BE3057;font-weight:600;margin-top:4px">{{ $d['type'] }} &middot; Download</div>
+          <div style="font-size:12px;color:#B3305A;font-weight:600;margin-top:4px">{{ $d['type'] }} &middot; Download</div>
         </div>
         <div style="flex:1;display:flex;justify-content:flex-end">
-          <span style="background:#F9EBEF;color:#BE3057;font-weight:600;font-size:13px;padding:6px 16px;border-radius:999px">Open →</span>
+          <span style="background:#F9EBEF;color:#B3305A;font-weight:600;font-size:13px;padding:6px 16px;border-radius:999px">Open →</span>
         </div>
       </a>
       @endforeach
@@ -46,3 +46,4 @@ $downloads = [
   </div>
 </div>
 @endsection
+

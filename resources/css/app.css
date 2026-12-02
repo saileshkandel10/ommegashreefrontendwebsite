@@ -3,8 +3,9 @@
 @tailwind utilities;
 
 :root {
-  --color-primary: #B72E5B;
-  --color-secondary: #306B83;
+  --color-primary: #B3305A;
+  --color-secondary: #1E4D63;
+  --color-tertiary: #2C6580;
   --color-accent: #F8E9EF;
   --color-background: #FAF8F9;
   --color-text: #252329;
@@ -67,8 +68,8 @@ h1,h2,h3,h4 { font-family: Sora, system-ui, sans-serif; }
 }
 
 @keyframes borderGlow {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(183,46,91,0); }
-  50% { box-shadow: 0 0 20px 4px rgba(183,46,91,0.15); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(179,48,90,0); }
+  50% { box-shadow: 0 0 20px 4px rgba(179,48,90,0.15); }
 }
 
 @keyframes textReveal {
@@ -103,7 +104,7 @@ h1,h2,h3,h4 { font-family: Sora, system-ui, sans-serif; }
 .dropdown-menu { display: none; opacity: 0; transform: translateY(8px); transition: all .25s ease; pointer-events: none; }
 .dropdown:hover .dropdown-menu { opacity: 1; transform: translateY(0); pointer-events: auto; animation: fadeInDown .25s ease forwards; }
 .dropdown-menu a { transition: all .15s ease; }
-.dropdown-menu a:hover { background: #F9EBEF; color: #B72E5B; padding-left: 20px; }
+.dropdown-menu a:hover { background: #F9EBEF; color: var(--color-primary); padding-left: 20px; }
 
 .nav-link { position: relative; transition: color .2s ease; }
 .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: var(--color-primary); transition: width .3s ease; }
@@ -141,8 +142,8 @@ h1,h2,h3,h4 { font-family: Sora, system-ui, sans-serif; }
 .download-item:hover .download-type { color: var(--color-secondary); }
 
 .footer-link { position: relative; transition: color .2s ease; }
-.footer-link::before { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 1px; background: #FFD3DE; transition: width .3s ease; }
-.footer-link:hover { color: #FFD3DE; }
+.footer-link::before { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 1px; background: #F8D5E0; transition: width .3s ease; }
+.footer-link:hover { color: #F8D5E0; }
 .footer-link:hover::before { width: 100%; }
 
 .social-icon { transition: all .25s ease; }
