@@ -48,11 +48,18 @@
 <div style="padding:0 80px 88px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px"><div><div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px">DEPARTMENTS</div><h2 style="font-family:Sora;font-size:40px;margin:10px 0 0;color:#2E2627">The teams behind every tablet</h2></div><a href="/departments" style="color:#BE3057;font-weight:600">All departments →</a></div>
 <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px">
-@foreach (['Research and Development','Quality Control','Quality Assurance','Production','Sales and Marketing'] as $i => $d)
-<?php $n = $i + 1; ?>
-<a href="/departments/{{ \Illuminate\Support\Str::slug($d) }}" class="card" style="display:flex;flex-direction:column;justify-content:space-between;min-height:200px;background:#fff;border:1px solid #EBDDE1;border-radius:22px;padding:26px"><div style="width:42px;height:42px;border-radius:12px;background:#F9EBEF;color:#BE3057;font-family:Sora;font-weight:700;display:flex;align-items:center;justify-content:center">{{ $n }}</div><div><div style="font-family:Sora;font-weight:600;font-size:19px;line-height:1.3;color:#2E2627;margin-bottom:10px">{{ $d }}</div><div style="color:#BE3057;font-weight:600;font-size:14px">Learn more →</div></div></a>
+@php
+$departments = [
+    ['num'=>1,'name'=>'Research & Development','slug'=>'research-development'],
+    ['num'=>2,'name'=>'Quality Control','slug'=>'quality-control'],
+    ['num'=>3,'name'=>'Quality Assurance','slug'=>'quality-assurance'],
+    ['num'=>4,'name'=>'Production','slug'=>'production'],
+    ['num'=>5,'name'=>'Sales & Marketing','slug'=>'sales-marketing'],
+];
+@endphp
+@foreach ($departments as $d)
+<a href="/{{ $d['slug'] }}" class="card" style="display:flex;flex-direction:column;justify-content:space-between;min-height:200px;background:#fff;border:1px solid #EBDDE1;border-radius:22px;padding:26px"><div style="width:42px;height:42px;border-radius:12px;background:#F9EBEF;color:#BE3057;font-family:Sora;font-weight:700;display:flex;align-items:center;justify-content:center">{{ $d['num'] }}</div><div><div style="font-family:Sora;font-weight:600;font-size:19px;line-height:1.3;color:#2E2627;margin-bottom:10px">{{ $d['name'] }}</div><div style="color:#BE3057;font-weight:600;font-size:14px">Learn more →</div></div></a>
 @endforeach
-</div>
 </div>
 
 <!-- categories + products -->
