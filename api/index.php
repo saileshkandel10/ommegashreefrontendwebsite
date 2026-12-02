@@ -11,7 +11,7 @@ if (!is_dir('/tmp/storage')) {
 }
 
 // Ensure database exists and run migrations
-$dbPath = '/tmp/database.sqlite';
+$dbPath = env('DB_DATABASE', '/tmp/database.sqlite');
 if (!file_exists($dbPath)) {
     touch($dbPath);
     // Run migrations
