@@ -34,9 +34,9 @@ Route::post('/enquiry', fn() => redirect('/products')->with('status','Enquiry re
 Route::get('/career', fn() => view('career.index'));
 Route::get('/contact', fn() => view('contact.index'));
 
-Route::get('/disclosure', fn() => view('disclosure.index'));
-Route::get('/disclosure/blog', fn() => view('disclosure.blog'));
-Route::get('/disclosure/news', fn() => view('disclosure.news'));
-Route::get('/disclosure/notice', fn() => view('disclosure.notice'));
-Route::get('/disclosure/gallery', fn() => view('disclosure.gallery'));
-Route::get('/disclosure/downloads', fn() => view('disclosure.downloads'));
+Route::get('/investment-relationship', fn() => view('disclosure.index'));
+Route::get('/investment-relationship/blog', fn() => view('disclosure.blog'));
+Route::get('/investment-relationship/news', fn() => view('disclosure.news'));
+Route::get('/investment-relationship/notice', fn() => view('disclosure.notice'));
+Route::get('/investment-relationship/gallery', fn() => view('disclosure.gallery'));
+Route::get('/investment-relationship/downloads', fn() => view('disclosure.downloads'));

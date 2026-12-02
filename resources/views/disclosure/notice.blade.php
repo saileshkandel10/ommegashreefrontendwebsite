@@ -89,7 +89,7 @@ $notices = [
 <div style="width:100%;max-width:1440px;margin:0 auto;background:#FBF8F9">
   <!-- page header -->
   <div style="background:#F9EBEF;padding:56px 80px 48px">
-    <div style="font-size:14px;color:#5A4E50;margin-bottom:20px"><a href="/" style="color:#BE3057;font-weight:600">Home</a> &nbsp;/&nbsp; Disclosure &nbsp;/&nbsp; Notice</div>
+    <div style="font-size:14px;color:#5A4E50;margin-bottom:20px"><a href="/" style="color:#BE3057;font-weight:600">Home</a> &nbsp;/&nbsp; Investment Relationship &nbsp;/&nbsp; Notice</div>
     <div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px">NOTICE</div>
     <h1 style="font-family:Sora;font-weight:700;font-size:56px;line-height:1.15;margin:10px 0 14px;color:#2E2627;letter-spacing:-1px">Notice</h1>
     <p style="font-size:18px;line-height:1.6;color:#5A4E50;margin:0;max-width:640px">AGM notices, shareholder communications and corporate notices of Om Megashree Pharmaceuticals.</p>

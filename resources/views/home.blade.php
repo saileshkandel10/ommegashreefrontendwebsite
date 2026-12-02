@@ -103,7 +103,7 @@ $departments = [
 
 <!-- gallery -->
 <div style="padding:0 80px 88px">
-<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px"><div><div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px">GALLERY</div><h2 style="font-family:Sora;font-size:40px;margin:10px 0 0;color:#2E2627">Inside Om Megashree</h2></div><a href="/disclosure/gallery" style="color:#BE3057;font-weight:600">View full gallery →</a></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px"><div><div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px">GALLERY</div><h2 style="font-family:Sora;font-size:40px;margin:10px 0 0;color:#2E2627">Inside Om Megashree</h2></div><a href="/investment-relationship/gallery" style="color:#BE3057;font-weight:600">View full gallery →</a></div>
 <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,230px);gap:16px">
 <div style="grid-column:span 2;grid-row:span 2;border-radius:24px;background:url('/images/professional/unnamed.webp') center center/cover no-repeat;display:flex;align-items:flex-end;padding:20px;color:#E6F0F5;font-size:12px">Factory exterior</div>
 <div style="border-radius:24px;background:url('/images/professional/unnamed.webp') center center/cover no-repeat;display:flex;align-items:flex-end;padding:16px;font-size:12px;color:#2E2627">Production line</div>
@@ -117,15 +117,15 @@ $departments = [
 <div style="margin:0 80px 88px;background:#F9EBEF;border-radius:28px;padding:48px 56px;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 380px;min-width:0"><div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px">SHAREHOLDER CORNER</div><h2 style="font-family:Sora;font-size:32px;line-height:1.25;margin:10px 0 12px;color:#2E2627">Information for our investors</h2><p style="font-size:16px;line-height:1.7;color:#5A4E50;margin:0">Nepal's 1st IPO-listed pharmaceuticals company. Find AGM and EGM notices, dematerialization details and downloads in one place.</p></div>
 <div style="flex:1 1 440px;min-width:0;display:flex;gap:14px;flex-wrap:wrap">
-<a href="/disclosure/notice" style="flex:1 1 130px;text-align:center;background:#BE3057;color:#fff;padding:16px;border-radius:16px;font-weight:600;font-size:14px">AGM / EGM Notices</a>
+<a href="/investment-relationship/notice" style="flex:1 1 130px;text-align:center;background:#BE3057;color:#fff;padding:16px;border-radius:16px;font-weight:600;font-size:14px">AGM / EGM Notices</a>
 <a href="#" style="flex:1 1 130px;text-align:center;background:#2B6684;color:#fff;padding:16px;border-radius:16px;font-weight:600;font-size:14px">Dematerialization</a>
-<a href="/disclosure/downloads" style="flex:1 1 130px;text-align:center;background:#fff;border:1.5px solid #BE3057;color:#BE3057;padding:15px;border-radius:16px;font-weight:600;font-size:14px">Downloads</a>
+<a href="/investment-relationship/downloads" style="flex:1 1 130px;text-align:center;background:#fff;border:1.5px solid #BE3057;color:#BE3057;padding:15px;border-radius:16px;font-weight:600;font-size:14px">Downloads</a>
 </div>
 </div>
 
 <!-- news -->
 <div style="padding:0 80px 88px">
-<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px"><div><div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px">DISCLOSURE</div><h2 style="font-family:Sora;font-size:40px;margin:10px 0 0;color:#2E2627">Notices, news and stories</h2></div><a href="/disclosure/blog" style="color:#BE3057;font-weight:600">All updates →</a></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px"><div><div style="color:#BE3057;font-weight:600;font-size:14px;letter-spacing:1.5px">INVESTMENT RELATIONSHIP</div><h2 style="font-family:Sora;font-size:40px;margin:10px 0 0;color:#2E2627">Notices, news and stories</h2></div><a href="/investment-relationship/blog" style="color:#BE3057;font-weight:600">All updates →</a></div>
 <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
 @foreach ([['NOTICE','OMPL AGM Notice'],['NOTICE','EGM Suchana'],['STORY','औषधिमा आत्मनिर्भर नेपाल: अर्जुन श्रेष्ठको संकल्प']] as $n)
 <a href="#" class="card" style="display:block;background:#fff;border:1px solid #EBDDE1;border-radius:20px;padding:28px"><span style="background:#F9EBEF;color:#BE3057;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">{{ $n[0] }}</span><div style="font-family:Sora;font-weight:600;font-size:20px;line-height:1.35;margin:18px 0 10px">{{ $n[1] }}</div><div style="font-size:14px;color:#BE3057;font-weight:600">Read more →</div></a>

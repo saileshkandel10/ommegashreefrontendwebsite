@@ -110,13 +110,13 @@
   <a href="/products" style="color:#2E2627">Products</a>
   <a href="/career" style="color:#2E2627">Career</a>
   <div class="dropdown" style="position:relative">
-    <a href="/disclosure" style="color:#2E2627">Disclosure</a>
+    <a href="/investment-relationship" style="color:#2E2627">Investment Relationship</a>
     <div class="dropdown-menu" style="position:absolute;top:100%;left:0;background:#fff;box-shadow:0 4px 12px rgba(0,0,0,.1);border-radius:8px;padding:8px 0;min-width:220px;z-index:50">
-      <a href="/disclosure/blog" style="display:block;padding:8px 16px;color:#2E2627">Blog</a>
-      <a href="/disclosure/news" style="display:block;padding:8px 16px;color:#2E2627">News</a>
-      <a href="/disclosure/notice" style="display:block;padding:8px 16px;color:#2E2627">Notice</a>
-      <a href="/disclosure/gallery" style="display:block;padding:8px 16px;color:#2E2627">Gallery</a>
-      <a href="/disclosure/downloads" style="display:block;padding:8px 16px;color:#2E2627">Downloads</a>
+      <a href="/investment-relationship/blog" style="display:block;padding:8px 16px;color:#2E2627">Blog</a>
+      <a href="/investment-relationship/news" style="display:block;padding:8px 16px;color:#2E2627">News</a>
+      <a href="/investment-relationship/notice" style="display:block;padding:8px 16px;color:#2E2627">Notice</a>
+      <a href="/investment-relationship/gallery" style="display:block;padding:8px 16px;color:#2E2627">Gallery</a>
+      <a href="/investment-relationship/downloads" style="display:block;padding:8px 16px;color:#2E2627">Downloads</a>
     </div>
   </div>
   <a href="/contact" style="color:#2E2627">Contact</a>
