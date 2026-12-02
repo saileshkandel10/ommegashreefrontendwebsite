@@ -58,7 +58,7 @@ $departments = [
 ];
 @endphp
 @foreach ($departments as $d)
-<a href="/{{ $d['slug'] }}" class="card" style="display:flex;flex-direction:column;justify-content:space-between;min-height:200px;background:#fff;border:1px solid #EBDDE1;border-radius:22px;padding:26px"><div style="width:48px;height:48px;border-radius:12px;background:#F9EBEF;color:#BE3057;display:flex;align-items:center;justify-content:center">{{ $d['icon'] }}</div><div><div style="font-family:Sora;font-weight:600;font-size:19px;line-height:1.3;color:#2E2627;margin-bottom:10px">{{ $d['name'] }}</div><div style="color:#BE3057;font-weight:600;font-size:14px">Learn more →</div></div></a>
+<a href="/{{ $d['slug'] }}" class="card" style="display:flex;flex-direction:column;justify-content:space-between;min-height:200px;background:#fff;border:1px solid #EBDDE1;border-radius:22px;padding:26px"><div style="width:48px;height:48px;border-radius:12px;background:#F9EBEF;color:#BE3057;display:flex;align-items:center;justify-content:center">{!! $d['icon'] !!}</div><div><div style="font-family:Sora;font-weight:600;font-size:19px;line-height:1.3;color:#2E2627;margin-bottom:10px">{{ $d['name'] }}</div><div style="color:#BE3057;font-weight:600;font-size:14px">Learn more →</div></div></a>
 @endforeach
 </div>
 
