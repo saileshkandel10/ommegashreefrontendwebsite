@@ -136,19 +136,19 @@
 </header>
 <main>@yield('content')</main>
 <!-- ===== NEWSLETTER + FOOTER (brand colors) ===== -->
-<footer class="ft" id="contact" style="--fp:#B3305A;--fpl:#e0668c;--fs:#1E4D63;--fsl:#8cc3dc;--fbg:#1E4D63;position:relative;background:var(--fbg);color:#c5d8e1;font-size:.9rem;overflow:hidden;padding-bottom:env(safe-area-inset-bottom,0px);font-family:Inter,system-ui,sans-serif">
+<footer class="ft" id="contact" style="--fp:#B3305A;--fpl:#e0668c;--fs:#1E4D63;--fsl:#8cc3dc;--fbg:#1E4D63;position:relative;background:var(--fbg);color:#fff;font-size:.9rem;overflow:hidden;padding-bottom:env(safe-area-inset-bottom,0px);font-family:Inter,system-ui,sans-serif">
 <style>
 .ft a{transition:.25s}
 .ft-in{max-width:1200px;margin:auto;padding:0 24px;position:relative;z-index:1}
 .ft-trust{border-bottom:1px solid #ffffff14;padding:26px 0}
 .ft-trust .ft-in{display:flex;gap:14px 34px;flex-wrap:wrap;justify-content:space-between}
-.ft-trust span{display:flex;align-items:center;gap:10px;color:#cfe0e3;font-size:.72rem;letter-spacing:.16em;font-weight:600}
-.ft-trust i{width:28px;height:28px;border-radius:50%;border:1px solid var(--fpl);display:grid;place-items:center;color:var(--fpl);font-style:normal;font-size:.75rem}
+.ft-trust span{display:flex;align-items:center;gap:10px;color:#fff;font-size:.72rem;letter-spacing:.16em;font-weight:600}
+.ft-trust i{width:28px;height:28px;border-radius:50%;border:1px solid #fff;display:grid;place-items:center;color:#fff;font-style:normal;font-size:.75rem}
 .ft-g{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 1fr;gap:40px;padding:70px 0 50px}
 @media(max-width:960px){.ft-g{grid-template-columns:1fr 1fr}.ft-brand{grid-column:1/-1}}
 @media(max-width:520px){.ft-g{grid-template-columns:1fr}}
 .ft-logo{display:flex;align-items:center;gap:10px;font-family:'Sora',Georgia,serif;font-size:1.45rem;color:#fff}
-.ft-nep{font-family:'Sora',Georgia,serif;font-size:1.15rem;color:var(--fpl);margin:18px 0 10px}
+.ft-nep{font-family:'Sora',Georgia,serif;font-size:1.15rem;color:#fff;margin:18px 0 10px}
 .ft-brand p{max-width:300px}
 .soc{display:flex;gap:10px;margin-top:22px}
 .soc a{width:40px;height:40px;border-radius:50%;border:1px solid #ffffff2a;display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:600}
@@ -162,7 +162,7 @@
 @media(max-width:860px){.ft-c{grid-template-columns:1fr}}
 .cc{border:1px solid #ffffff1a;border-radius:20px;padding:24px;background:#ffffff08;transition:.35s}
 .cc:hover{border-color:var(--fpl);transform:translateY(-5px);background:#B3305A22}
-.cc small{display:block;color:var(--fpl);letter-spacing:.22em;font-weight:600;font-size:.68rem;margin-bottom:10px}
+.cc small{display:block;color:#fff;letter-spacing:.22em;font-weight:600;font-size:.68rem;margin-bottom:10px}
 .cc b{color:#fff;font-weight:500;display:block}.cc a:hover{color:var(--fpl)}
 .ft-art{position:relative;height:190px;z-index=1}
 .ecg{position:absolute;left:0;top:0;width:100%;height:50px}
