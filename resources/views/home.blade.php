@@ -197,6 +197,22 @@ $departments = [
     /* mobile: hide writing, show only image slider */
     .hero-counter,.hero-text-content,.hero-stats,.hero-dots{display:none!important}
   }
+  @media (max-width:1024px){
+    [style*="grid-template-columns:repeat(5,"]{grid-template-columns:repeat(3,1fr)!important}
+    [style*="grid-template-columns:repeat(4,"]{grid-template-columns:repeat(2,1fr)!important}
+    [style*="padding:88px 80px"],[style*="padding:72px 80px"],[style*="padding:56px 80px"],[style*="padding:0 80px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="margin:0 80px"],[style*="margin:0 80px 72px"],[style*="margin:0 80px 88px"]{margin-left:0!important;margin-right:0!important}
+    h1{font-size:48px!important}
+    h2{font-size:32px!important}
+    [style*="height:720px"]{height:520px!important}
+  }
+  @media (max-width:1280px){
+    [style*="padding:88px 80px"],[style*="padding:72px 80px"],[style*="padding:56px 80px"],[style*="padding:0 80px"]{padding-left:60px!important;padding-right:60px!important}
+    [style*="margin:0 80px"],[style*="margin:0 80px 72px"],[style*="margin:0 80px 88px"]{margin-left:40px!important;margin-right:40px!important}
+  }
+  @media (min-width:1440px){
+    [style*="max-width:1440px"]{max-width:100%!important}
+  }
 </style>
 <script>
   var slideIndex=0;var totalSlides=5;var track=document.getElementById('slider-track');var slideNum=document.getElementById('slide-num');var dots=document.querySelectorAll('.slide-dot');var timer=null;
