@@ -254,8 +254,8 @@ $departments = [
 <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
 @php $statDelay = 0; @endphp
 @foreach ([['8+','Years of experience'],['100+','Dedicated team'],['70+','Product licenses'],['ISO','Certified']] as $s)
-@php $target = preg_replace('/[^0-9]/', '', $s[0]); $suffix = str_replace($target, '', $s[0]); @endphp
-<div class="stat-card reveal-on-scroll" style="background:#fff;border:1px solid #EBDDE1;border-radius:16px;padding:20px;animation-delay:{{ $statDelay }}ms"><div class="stat-number count-up" data-target="{{ $target }}" data-suffix="{{ $suffix }}" style="font-family:Sora;font-weight:700;font-size:34px;color:#B3305A">0{{ $suffix }}</div><div style="font-size:14px;color:#5A4E50">{{ $s[1] }}</div></div>
+@php $target = preg_replace('/[^0-9]/', '', $s[0]); $suffix = str_replace($target, '', $s[0]); $initial = $target ? '0' : ''; @endphp
+<div class="stat-card reveal-on-scroll" style="background:#fff;border:1px solid #EBDDE1;border-radius:16px;padding:20px;animation-delay:{{ $statDelay }}ms"><div class="stat-number count-up" data-target="{{ $target }}" data-suffix="{{ $suffix }}" style="font-family:Sora;font-weight:700;font-size:34px;color:#B3305A">{{ $initial }}{{ $suffix }}</div><div style="font-size:14px;color:#5A4E50">{{ $s[1] }}</div></div>
 @php $statDelay += 150; @endphp
 @endforeach
 </div>
