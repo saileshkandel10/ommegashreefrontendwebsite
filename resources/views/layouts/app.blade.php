@@ -155,7 +155,7 @@
 .soc a:hover{background:var(--fpl);border-color:var(--fpl);transform:translateY(-4px)}
 .ft h4{color:#fff;font-size:.72rem;letter-spacing:.24em;margin-bottom:18px;font-weight:600}
 .ft ul{list-style:none;padding:0;margin:0}.ft li{margin-bottom:11px}
-.ft li a{position:relative;display:inline-block}
+.ft li a{position:relative;display:inline-block;color:#fff}
 .ft li a:before{content:"";position:absolute;left:0;top:50%;width:0;height:2px;background:var(--fpl);transition:.25s}
 .ft li a:hover{color:#fff;padding-left:14px}.ft li a:hover:before{width:8px}
 .ft-c{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:60px}
@@ -163,7 +163,7 @@
 .cc{border:1px solid #ffffff1a;border-radius:20px;padding:24px;background:#ffffff08;transition:.35s}
 .cc:hover{border-color:var(--fpl);transform:translateY(-5px);background:#B3305A22}
 .cc small{display:block;color:#fff;letter-spacing:.22em;font-weight:600;font-size:.68rem;margin-bottom:10px}
-.cc b{color:#fff;font-weight:500;display:block}.cc a:hover{color:var(--fpl)}
+.cc b{color:#fff;font-weight:500;display:block}.cc a{color:#fff}.cc a:hover{color:var(--fpl)}
 .ft-art{position:relative;height:190px;z-index=1}
 .ecg{position:absolute;left:0;top:0;width:100%;height:50px}
 .ecg path{fill:none;stroke:var(--fpl);stroke-width:2;stroke-linecap:round;stroke-dasharray:1000;stroke-dashoffset:1000;animation:ecg 6s linear infinite;filter:drop-shadow(0 0 6px var(--fpl))}
