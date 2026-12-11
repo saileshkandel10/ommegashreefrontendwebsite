@@ -56,7 +56,7 @@ $departments = [
     ['img'=>'/images/quality.jpg','name'=>'Quality Control','slug'=>'quality-control'],
     ['img'=>'/images/assurance.jpg','name'=>'Quality Assurance','slug'=>'quality-assurance'],
     ['img'=>'/images/production.jpg','name'=>'Production','slug'=>'production'],
-    ['img'=>'https://picsum.photos/400/200?random=5','name'=>'Sales & Marketing','slug'=>'sales-marketing'],
+    ['img'=>'/images/sales.jpg','name'=>'Sales & Marketing','slug'=>'sales-marketing'],
 ];
 @endphp
 @foreach ($departments as $d)
