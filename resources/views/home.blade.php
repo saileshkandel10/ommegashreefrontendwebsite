@@ -52,15 +52,15 @@
 <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px">
 @php
 $departments = [
-    ['icon'=>'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>','name'=>'Research & Development','slug'=>'research-development'],
-    ['icon'=>'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v6l4 2"></path></svg>','name'=>'Quality Control','slug'=>'quality-control'],
-    ['icon'=>'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 12l2 2 4-4"></path><path d="M21 12c0 4.97-4.03 9-9 9s-9-4.03-9-9 4.03-9 9-9 9 4.03 9 9z"></path></svg>','name'=>'Quality Assurance','slug'=>'quality-assurance'],
-    ['icon'=>'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>','name'=>'Production','slug'=>'production'],
-    ['icon'=>'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path><path d="M5 3.13a4 4 0 0 1 0 7.75"></path><path d="M21 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 2.13a4 4 0 0 1 0 7.75"></path></svg>','name'=>'Sales & Marketing','slug'=>'sales-marketing'],
+    ['img'=>'/images/professional/laboratory.jpg','name'=>'Research & Development','slug'=>'research-development'],
+    ['img'=>'/images/professional/laboratory.jpg','name'=>'Quality Control','slug'=>'quality-control'],
+    ['img'=>'/images/professional/factory.jpg','name'=>'Quality Assurance','slug'=>'quality-assurance'],
+    ['img'=>'/images/professional/production.jpg','name'=>'Production','slug'=>'production'],
+    ['img'=>'/images/professional/office.jpg','name'=>'Sales & Marketing','slug'=>'sales-marketing'],
 ];
 @endphp
 @foreach ($departments as $d)
-<a href="/{{ $d['slug'] }}" class="card" style="display:flex;flex-direction:column;justify-content:space-between;min-height:200px;background:#fff;border:1px solid #EBDDE1;border-radius:22px;padding:26px"><div style="width:48px;height:48px;border-radius:12px;background:#F9EBEF;color:#B3305A;display:flex;align-items:center;justify-content:center">{!! $d['icon'] !!}</div><div><div style="font-family:Sora;font-weight:600;font-size:19px;line-height:1.3;color:#2E2627;margin-bottom:10px">{{ $d['name'] }}</div><div style="color:#B3305A;font-weight:600;font-size:14px">Learn more →</div></div></a>
+<a href="/{{ $d['slug'] }}" class="card" style="display:flex;flex-direction:column;justify-content:space-between;min-height:200px;background:#fff;border:1px solid #EBDDE1;border-radius:22px;padding:26px;overflow:hidden"><div style="height:110px;border-radius:14px;background:#F9EBEF;overflow:hidden;margin-bottom:16px"><img src="{{ $d['img'] }}" alt="{{ $d['name'] }}" style="width:100%;height:100%;object-fit:cover;display:block"></div><div><div style="font-family:Sora;font-weight:600;font-size:19px;line-height:1.3;color:#2E2627;margin-bottom:10px">{{ $d['name'] }}</div><div style="color:#B3305A;font-weight:600;font-size:14px">Learn more →</div></div></a>
 @endforeach
 </div>
 
@@ -334,7 +334,7 @@ $leadingProducts = [
     /* flex to column */
     [style*="flex-direction:row"],[style*="flex-wrap:wrap"][style*="gap:48px"],[style*="flex-wrap:wrap"][style*="gap:64px"],[style*="flex-wrap:wrap"][style*="gap:40px"]{flex-direction:column!important;align-items:stretch!important}
     /* image heights */
-    [style*="height:420px"],[style*="height:440px"],[style*="height:260px"],[style*="height:280px"],[style*="height:340px"],[style*="height:220px"],[style*="height:200px"],[style*="height:300px"],[style*="height:142px"]{height:auto!important;max-height:250px!important}
+    [style*="height:420px"],[style*="height:440px"],[style*="height:260px"],[style*="height:280px"],[style*="height:340px"],[style*="height:220px"],[style*="height:200px"],[style*="height:300px"],[style*="height:142px"],[style*="height:110px"]{height:auto!important;max-height:180px!important}
     /* about section photos stack */
     [style*="grid-template-columns:repeat(2,minmax(0,1fr))"][style*="gap:16px"]{grid-template-columns:1fr!important}
     /* careers CTA stack */
@@ -360,7 +360,7 @@ $leadingProducts = [
     [style*="grid-template-rows:repeat(2,230px)"]{grid-template-rows:repeat(4,200px)!important}
     [style*="grid-column:span 2;grid-row:span 2"]{grid-column:span 1!important;grid-row:span 1!important}
     [style*="flex-direction:row"],[style*="flex-wrap:wrap"][style*="gap:48px"],[style*="flex-wrap:wrap"][style*="gap:64px"],[style*="flex-wrap:wrap"][style*="gap:40px"]{flex-direction:column!important;align-items:stretch!important}
-    [style*="height:420px"],[style*="height:440px"],[style*="height:260px"],[style*="height:280px"],[style*="height:340px"],[style*="height:220px"],[style*="height:200px"],[style*="height:300px"],[style*="height:142px"]{height:auto!important;max-height:200px!important}
+    [style*="height:420px"],[style*="height:440px"],[style*="height:260px"],[style*="height:280px"],[style*="height:340px"],[style*="height:220px"],[style*="height:200px"],[style*="height:300px"],[style*="height:142px"],[style*="height:110px"]{height:auto!important;max-height:160px!important}
     [style*="grid-template-columns:repeat(2,minmax(0,1fr))"][style*="gap:16px"]{grid-template-columns:1fr!important}
     [style*="margin:0 80px 88px"][style*="background:#B3305A"]{padding:32px 16px!important}
     /* mobile: hide writing, show only image slider */
