@@ -52,11 +52,11 @@
 <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px">
 @php
 $departments = [
-    ['img'=>'https://images.unsplash.com/photo-1581090951139-7843b72067ac?w=400&h=200&fit=crop','name'=>'Research & Development','slug'=>'research-development'],
-    ['img'=>'https://images.unsplash.com/photo-1576871337433-894857871c6e?w=400&h=200&fit=crop','name'=>'Quality Control','slug'=>'quality-control'],
-    ['img'=>'https://images.unsplash.com/photo-1582719478260-c8474ca5b26a?w=400&h=200&fit=crop','name'=>'Quality Assurance','slug'=>'quality-assurance'],
-    ['img'=>'https://images.unsplash.com/photo-1556656793-0b7337a66741?w=400&h=200&fit=crop','name'=>'Production','slug'=>'production'],
-    ['img'=>'https://images.unsplash.com/photo-1497366216548-37526070297c?w=400&h=200&fit=crop','name'=>'Sales & Marketing','slug'=>'sales-marketing'],
+    ['img'=>'https://picsum.photos/400/200?random=1','name'=>'Research & Development','slug'=>'research-development'],
+    ['img'=>'https://picsum.photos/400/200?random=2','name'=>'Quality Control','slug'=>'quality-control'],
+    ['img'=>'https://picsum.photos/400/200?random=3','name'=>'Quality Assurance','slug'=>'quality-assurance'],
+    ['img'=>'https://picsum.photos/400/200?random=4','name'=>'Production','slug'=>'production'],
+    ['img'=>'https://picsum.photos/400/200?random=5','name'=>'Sales & Marketing','slug'=>'sales-marketing'],
 ];
 @endphp
 @foreach ($departments as $d)
