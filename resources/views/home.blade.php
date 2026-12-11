@@ -52,10 +52,10 @@
 <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px">
 @php
 $departments = [
-    ['img'=>'https://picsum.photos/400/200?random=1','name'=>'Research & Development','slug'=>'research-development'],
-    ['img'=>'https://picsum.photos/400/200?random=2','name'=>'Quality Control','slug'=>'quality-control'],
-    ['img'=>'https://picsum.photos/400/200?random=3','name'=>'Quality Assurance','slug'=>'quality-assurance'],
-    ['img'=>'https://picsum.photos/400/200?random=4','name'=>'Production','slug'=>'production'],
+    ['img'=>'/images/research.jpg','name'=>'Research & Development','slug'=>'research-development'],
+    ['img'=>'/images/quality.jpg','name'=>'Quality Control','slug'=>'quality-control'],
+    ['img'=>'/images/assurance.jpg','name'=>'Quality Assurance','slug'=>'quality-assurance'],
+    ['img'=>'/images/production.jpg','name'=>'Production','slug'=>'production'],
     ['img'=>'https://picsum.photos/400/200?random=5','name'=>'Sales & Marketing','slug'=>'sales-marketing'],
 ];
 @endphp
