@@ -90,5 +90,48 @@
     </div>
   </div>
 </div>
+
+<style>
+  @media (max-width:1024px){
+    [style*="padding:56px 80px 48px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="padding:0 80px 56px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="padding:0 80px 72px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="font-size:56px"]{font-size:44px!important}
+    [style*="font-size:36px"]{font-size:30px!important}
+    [style*="grid-template-columns:repeat(3,minmax(0,1fr))"]{grid-template-columns:repeat(2,1fr)!important}
+    [style*="flex-wrap:wrap"][style*="gap:48px"]{flex-direction:column!important}
+    [style*="flex:1 1 520px"],[style*="flex:0 0 320px"]{flex:1 1 100%!important}
+  }
+  @media (max-width:768px){
+    [style*="padding:56px 80px 48px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="padding:0 80px 56px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="padding:0 80px 72px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="font-size:56px"]{font-size:34px!important}
+    [style*="font-size:36px"]{font-size:26px!important}
+    [style*="font-size:20px"]{font-size:18px!important}
+    [style*="height:420px"]{height:300px!important}
+    [style*="grid-template-columns:repeat(3,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="flex-wrap:wrap"][style*="gap:48px"]{flex-direction:column!important;align-items:stretch!important}
+    [style*="flex:1 1 520px"],[style*="flex:0 0 320px"]{flex:1 1 100%!important}
+    [style*="padding:28px"]{padding:20px!important}
+    [style*="padding:32px"]{padding:24px!important}
+    [style*="padding:36px 32px"]{padding:24px 20px!important}
+  }
+  @media (max-width:480px){
+    [style*="padding:56px 80px 48px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="padding:0 80px 56px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="padding:0 80px 72px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="font-size:56px"]{font-size:28px!important}
+    [style*="font-size:36px"]{font-size:22px!important}
+    [style*="font-size:20px"]{font-size:17px!important}
+    [style*="height:420px"]{height:250px!important}
+    [style*="grid-template-columns:repeat(3,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="flex-wrap:wrap"][style*="gap:48px"]{flex-direction:column!important;align-items:stretch!important}
+    [style*="flex:1 1 520px"],[style*="flex:0 0 320px"]{flex:1 1 100%!important}
+    [style*="padding:28px"]{padding:16px!important}
+    [style*="padding:32px"]{padding:20px!important}
+    [style*="padding:36px 32px"]{padding:20px 16px!important}
+  }
+</style>
 @endsection
 

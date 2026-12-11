@@ -29,8 +29,38 @@ $pageTitle = $product['n'] . ' | Om Megashree Pharmaceuticals';
                 <div><label style="font-size:13px;font-weight:600;display:block;margin-bottom:6px;color:#5A4E50">Phone</label><input type="text" name="phone" placeholder="98XXXXXXXX" style="width:100%;height:46px;border:1px solid #EBDDE1;border-radius:12px;padding:0 16px;font-size:14px;box-sizing:border-box"></div>
                 <div><label style="font-size:13px;font-weight:600;display:block;margin-bottom:6px;color:#5A4E50">Organization / Company</label><input type="text" name="organization" placeholder="Hospital / Pharmacy / Clinic" style="width:100%;height:46px;border:1px solid #EBDDE1;border-radius:12px;padding:0 16px;font-size:14px;box-sizing:border-box"></div>
                 <div style="grid-column:span 2"><label style="font-size:13px;font-weight:600;display:block;margin-bottom:6px;color:#5A4E50">Message</label><textarea name="message" placeholder="Tell us your requirement" required style="width:100%;height:120px;border:1px solid #EBDDE1;border-radius:12px;padding:12px 16px;font-size:14px;box-sizing:border-box"></textarea></div>
-                <div style="grid-column:span 2"><button type="submit" style="background:#B3305A;color:#fff;padding:15px 30px;border:none;border-radius:999px;font-weight:600;font-size:14px;cursor:pointer">Send enquiry</button></div>
+                <div style="grid-column:span 2"><button type="submit" style="background:#B3305A;color:#fff;padding:15px 30px;border:none;border-radius:999px;font-weight:600;font-size:14px;cursor:pointer;width:100%">Send enquiry</button></div>
             </form>
         </div>
     </div>
 </x-admin.layout.app>
+
+<style>
+  @media (max-width:1024px){
+    [style*="padding:56px 80px 24px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="padding:56px 80px 72px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="font-size:48px"]{font-size:40px!important}
+    [style*="font-size:32px"]{font-size:28px!important}
+  }
+  @media (max-width:768px){
+    [style*="padding:56px 80px 24px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="padding:56px 80px 72px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="flex:1 1 520px"],[style*="flex:1 1 560px"]{flex:1 1 100%!important}
+    [style*="height:420px"]{height:300px!important}
+    [style*="grid-template-columns:repeat(2,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="gap:40px"]{gap:20px!important}
+    [style*="font-size:48px"]{font-size:32px!important}
+    [style*="font-size:32px"]{font-size:26px!important}
+    [style*="max-width:560px"]{max-width:100%!important}
+    [style*="justify-content:space-between"][style*="flex-wrap:wrap"]{justify-content:flex-start!important}
+    [style*="align-items:flex-start"]{align-items:stretch!important}
+  }
+  @media (max-width:480px){
+    [style*="padding:56px 80px 24px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="padding:56px 80px 72px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="height:420px"]{height:240px!important}
+    [style*="font-size:48px"]{font-size:28px!important}
+    [style*="font-size:32px"]{font-size:22px!important}
+    [style*="padding:22px"]{padding:16px!important}
+  }
+</style>

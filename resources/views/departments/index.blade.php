@@ -34,5 +34,33 @@
     </div>
   </div>
 </div>
+
+<style>
+  @media (max-width:1024px){
+    [style*="padding:56px 80px 48px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="padding:0 80px 72px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="font-size:56px"]{font-size:44px!important}
+    [style*="font-size:36px"]{font-size:30px!important}
+    [style*="repeat(auto-fit,minmax(280px,1fr))"]{grid-template-columns:repeat(2,1fr)!important}
+  }
+  @media (max-width:768px){
+    [style*="padding:56px 80px 48px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="padding:0 80px 72px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="font-size:56px"]{font-size:34px!important}
+    [style*="font-size:36px"]{font-size:26px!important}
+    [style*="font-size:22px"]{font-size:20px!important}
+    [style*="repeat(auto-fit,minmax(280px,1fr))"]{grid-template-columns:1fr!important}
+    [style*="padding:32px"]{padding:24px!important}
+  }
+  @media (max-width:480px){
+    [style*="padding:56px 80px 48px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="padding:0 80px 72px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="font-size:56px"]{font-size:28px!important}
+    [style*="font-size:36px"]{font-size:22px!important}
+    [style*="font-size:22px"]{font-size:18px!important}
+    [style*="repeat(auto-fit,minmax(280px,1fr))"]{grid-template-columns:1fr!important}
+    [style*="padding:32px"]{padding:20px!important}
+  }
+</style>
 @endsection
 

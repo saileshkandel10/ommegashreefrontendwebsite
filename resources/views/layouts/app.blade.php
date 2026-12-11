@@ -60,13 +60,6 @@
   h2{font-size:26px!important;line-height:1.3!important}
   footer{padding:40px 20px!important;display:flex;flex-direction:column!important;gap:24px!important}
 }
-@media (max-width:480px){
-  h1{font-size:28px!important}
-  h2{font-size:22px!important}
-  header{height:auto;padding:12px 20px}
-  [style*="padding:88px 80px"],[style*="padding:72px 80px"],[style*="padding:56px 80px"],[style*="padding:44px"],[style*="padding:36px"],[style*="padding:56px 80px 56px"],[style*="padding:40px 80px"],[style*="padding:0 80px 40px"],[style*="padding:0 80px 72px"],[style*="padding:0 80px 88px"],[style*="padding:0 80px"]{padding-left:16px!important;padding-right:16px!important}
-  [style*="margin:0 80px"],[style*="margin:56px 80px"],[style*="margin:0 80px 72px"],[style*="margin:0 80px 88px"],[style*="margin:56px 80px 24px"],[style*="margin:72px 80px 24px"]{margin-left:0!important;margin-right:0!important}
-}
   @media (max-width:480px){
     h1{font-size:28px!important}
     h2{font-size:22px!important}
@@ -78,6 +71,8 @@
     [style*="flex-direction:row"],[style*="gap:48px"],[style*="gap:64px"]{flex-direction:column!important}
     [style*="height:420px"],[style*="height:440px"],[style*="height:260px"],[style*="height:280px"],[style*="height:340px"],[style*="height:220px"],[style*="height:200px"]{height:auto!important;max-height:200px!important}
     [style*="position:sticky;top:24px"]{position:static!important}
+    [style*="flex-wrap:wrap"][style*="gap:40px"]{flex-direction:column!important;align-items:stretch!important}
+    [style*="flex:1 1 240px"],[style*="flex:1 1 480px"],[style*="flex:1 1 440px"],[style*="flex:1 1 520px"],[style*="flex:1 1 380px"],[style*="flex:1 1 360px"],[style*="flex:1.4 1 520px"]{flex:1 1 100%!important}
   }
 </style>
 </head>

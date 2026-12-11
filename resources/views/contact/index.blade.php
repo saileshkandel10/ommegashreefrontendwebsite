@@ -126,4 +126,40 @@
         </div>
     </div>
 </div>
+
+<style>
+  @media (max-width:1024px){
+    [style*="padding:56px 80px 48px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="padding:56px 80px 80px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="font-size:56px"]{font-size:44px!important}
+    [style*="grid-template-columns:repeat(auto-fit,minmax(480px,1fr))"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns:repeat(2,1fr)"][style*="gap:16px"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns:repeat(2,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="height:360px"]{height:280px!important}
+  }
+  @media (max-width:768px){
+    [style*="padding:56px 80px 48px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="padding:56px 80px 80px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="font-size:56px"]{font-size:34px!important}
+    [style*="font-size:28px"]{font-size:24px!important}
+    [style*="grid-template-columns:repeat(auto-fit,minmax(480px,1fr))"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns:repeat(2,1fr)"][style*="gap:16px"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns:repeat(2,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="height:360px"]{height:250px!important}
+    [style*="padding:40px"]{padding:24px!important}
+    [style*="padding:24px"]{padding:20px!important}
+  }
+  @media (max-width:480px){
+    [style*="padding:56px 80px 48px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="padding:56px 80px 80px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="font-size:56px"]{font-size:28px!important}
+    [style*="font-size:28px"]{font-size:22px!important}
+    [style*="grid-template-columns:repeat(auto-fit,minmax(480px,1fr))"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns:repeat(2,1fr)"][style*="gap:16px"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns:repeat(2,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="height:360px"]{height:220px!important}
+    [style*="padding:40px"]{padding:20px!important}
+    [style*="padding:24px"]{padding:16px!important}
+  }
+</style>
 @endsection

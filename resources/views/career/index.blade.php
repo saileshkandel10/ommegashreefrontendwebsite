@@ -94,5 +94,59 @@ $steps = [
     </div>
   </div>
 </div>
+
+<style>
+  @media (max-width:1024px){
+    [style*="padding:56px 80px 56px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="padding:72px 80px 24px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="padding:56px 80px 24px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="margin:56px 80px 72px"]{margin-left:0!important;margin-right:0!important}
+    [style*="font-size:56px"]{font-size:44px!important}
+    [style*="font-size:36px"]{font-size:30px!important}
+    [style*="font-size:32px"]{font-size:28px!important}
+    [style*="grid-template-columns:repeat(3,minmax(0,1fr))"]{grid-template-columns:repeat(2,1fr)!important}
+    [style*="grid-template-columns:repeat(4,minmax(0,1fr))"]{grid-template-columns:repeat(2,1fr)!important}
+    [style*="grid-template-columns:repeat(2,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="flex-wrap:wrap"][style*="gap:40px"]{flex-direction:column!important;align-items:stretch!important}
+    [style*="flex:1 1 340px"],[style*="flex:1 1 560px"]{flex:1 1 100%!important}
+  }
+  @media (max-width:768px){
+    [style*="padding:56px 80px 56px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="padding:72px 80px 24px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="padding:56px 80px 24px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="margin:56px 80px 72px"]{margin-left:0!important;margin-right:0!important}
+    [style*="font-size:56px"]{font-size:34px!important}
+    [style*="font-size:36px"]{font-size:26px!important}
+    [style*="font-size:32px"]{font-size:24px!important}
+    [style*="font-size:20px"]{font-size:18px!important}
+    [style*="grid-template-columns:repeat(3,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns:repeat(4,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns:repeat(2,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="flex-wrap:wrap"][style*="gap:40px"]{flex-direction:column!important;align-items:stretch!important}
+    [style*="flex:1 1 340px"],[style*="flex:1 1 560px"]{flex:1 1 100%!important}
+    [style*="height:100%"][style*="object-fit:cover"]{height:300px!important}
+    [style*="padding:28px"]{padding:20px!important}
+    [style*="padding:40px"]{padding:24px!important}
+    [style*="justify-content:space-between"][style*="flex-wrap:wrap"]{justify-content:center!important}
+  }
+  @media (max-width:480px){
+    [style*="padding:56px 80px 56px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="padding:72px 80px 24px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="padding:56px 80px 24px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="margin:56px 80px 72px"]{margin-left:0!important;margin-right:0!important}
+    [style*="font-size:56px"]{font-size:28px!important}
+    [style*="font-size:36px"]{font-size:22px!important}
+    [style*="font-size:32px"]{font-size:20px!important}
+    [style*="font-size:20px"]{font-size:17px!important}
+    [style*="grid-template-columns:repeat(3,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns:repeat(4,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns:repeat(2,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="flex-wrap:wrap"][style*="gap:40px"]{flex-direction:column!important;align-items:stretch!important}
+    [style*="flex:1 1 340px"],[style*="flex:1 1 560px"]{flex:1 1 100%!important}
+    [style*="height:100%"][style*="object-fit:cover"]{height:250px!important}
+    [style*="padding:28px"]{padding:16px!important}
+    [style*="padding:40px"]{padding:20px!important}
+  }
+</style>
 @endsection
 

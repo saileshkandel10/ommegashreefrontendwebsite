@@ -46,6 +46,55 @@
     </div>
     <a href="/our-vision-and-mission" style="display:flex;justify-content:space-between;align-items:center;background:#2C6580;color:#fff;border-radius:22px;padding:28px 36px"><div><div style="font-size:13px;color:#F8E9EF;font-weight:600;letter-spacing:1px">NEXT</div><div style="font-family:Sora;font-weight:600;font-size:22px;margin-top:4px">Our Vision and Mission</div></div><div style="width:48px;height:48px;border-radius:50%;background:#fff;color:#B3305A;display:flex;align-items:center;justify-content:center;font-size:22px">→</div></a>
   </div>
+    </div>
+  </div>
 </div>
-</div>
+
+<style>
+  @media (max-width:1024px){
+    [style*="background:#F8E9EF;padding:56px 80px 48px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="padding:56px 80px 72px"]{padding-left:40px!important;padding-right:40px!important}
+    [style*="font-size:60px"]{font-size:48px!important}
+    [style*="font-size:64px"]{font-size:48px!important}
+    [style*="font-size:34px"]{font-size:28px!important}
+    [style*="grid-template-columns:repeat(3,minmax(0,1fr))"]{grid-template-columns:repeat(2,1fr)!important}
+    [style*="flex-wrap:wrap"][style*="gap:48px"]{flex-direction:column!important}
+    [style*="flex:0 1 340px"],[style*="flex:1 1 640px"]{flex:1 1 100%!important}
+    [style*="position:sticky;top:24px"]{position:static!important;top:auto!important}
+  }
+  @media (max-width:768px){
+    [style*="background:#F8E9EF;padding:56px 80px 48px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="padding:56px 80px 72px"]{padding-left:20px!important;padding-right:20px!important}
+    [style*="font-size:60px"]{font-size:34px!important}
+    [style*="font-size:64px"]{font-size:34px!important}
+    [style*="font-size:34px"]{font-size:24px!important}
+    [style*="font-size:22px"]{font-size:20px!important}
+    [style*="font-size:19px"]{font-size:17px!important}
+    [style*="grid-template-columns:repeat(3,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="flex-wrap:wrap"][style*="gap:48px"]{flex-direction:column!important;align-items:stretch!important}
+    [style*="flex:0 1 340px"],[style*="flex:1 1 640px"]{flex:1 1 100%!important}
+    [style*="position:sticky;top:24px"]{position:static!important;top:auto!important}
+    [style*="width:220px;height:220px"]{width:160px!important;height:160px!important}
+    [style*="padding:32px"]{padding:24px!important}
+    [style*="padding:48px 56px"]{padding:32px 24px!important}
+    [style*="padding:12px"]{padding:10px!important}
+  }
+  @media (max-width:480px){
+    [style*="background:#F8E9EF;padding:56px 80px 48px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="padding:56px 80px 72px"]{padding-left:16px!important;padding-right:16px!important}
+    [style*="font-size:60px"]{font-size:28px!important}
+    [style*="font-size:64px"]{font-size:28px!important}
+    [style*="font-size:34px"]{font-size:20px!important}
+    [style*="font-size:22px"]{font-size:18px!important}
+    [style*="font-size:19px"]{font-size:16px!important}
+    [style*="grid-template-columns:repeat(3,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+    [style*="flex-wrap:wrap"][style*="gap:48px"]{flex-direction:column!important;align-items:stretch!important}
+    [style*="flex:0 1 340px"],[style*="flex:1 1 640px"]{flex:1 1 100%!important}
+    [style*="position:sticky;top:24px"]{position:static!important;top:auto!important}
+    [style*="width:220px;height:220px"]{width:140px!important;height:140px!important}
+    [style*="padding:32px"]{padding:20px!important}
+    [style*="padding:48px 56px"]{padding:24px 20px!important}
+    [style*="padding:12px"]{padding:8px!important}
+  }
+</style>
 @endsection
