@@ -69,8 +69,16 @@ $departments = [
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:36px"><div><div style="color:#B3305A;font-weight:600;font-size:14px;letter-spacing:1.5px">PRODUCTS</div><h2 style="font-family:Sora;font-size:40px;margin:10px 0 0;color:#2E2627">Leading products</h2></div><a href="/products" style="color:#B3305A;font-weight:600">View all products →</a></div>
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px"><span style="background:#B3305A;color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600">All</span><span style="background:#fff;border:1px solid #EBDDE1;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:500">Cardiac</span><span style="background:#fff;border:1px solid #EBDDE1;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:500">Anti-Diabetic</span><span style="background:#fff;border:1px solid #EBDDE1;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:500">General</span></div>
 <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px">
-@foreach ([['CARDIAC','Emflo 10','Tablet'],['CARDIAC','Rosu 10','Tablet'],['CARDIAC','Emflo 25','Tablet'],['CARDIAC','Rosu 5','Tablet']] as $p)
-<a href="/products/{{ \Illuminate\Support\Str::slug($p[1]) }}" class="card" style="display:block;background:#fff;border:1px solid #EBDDE1;border-radius:20px;overflow:hidden"><div style="height:200px;background:#F9EBEF;display:flex;align-items:center;justify-content:center;font-size:12px;color:#5A4E50">{{ $p[1] }}</div><div style="padding:20px"><div style="font-size:12px;font-weight:600;color:#B3305A">{{ $p[0] }}</div><div style="font-family:Sora;font-weight:600;font-size:20px;margin:6px 0 4px">{{ $p[1] }}</div><div style="font-size:14px;color:#5A4E50">{{ $p[2] }}</div></div></a>
+@php
+$leadingProducts = [
+    ['c'=>'CARDIAC','n'=>'Emflo 10','f'=>'Tablet','img'=>'emflo-10.jpg'],
+    ['c'=>'CARDIAC','n'=>'Rosu 10','f'=>'Tablet','img'=>'rosu-10.jpg'],
+    ['c'=>'CARDIAC','n'=>'Emflo 25','f'=>'Tablet','img'=>'emflo-25.jpg'],
+    ['c'=>'CARDIAC','n'=>'Rosu 5','f'=>'Tablet','img'=>'rosu-5.jpg'],
+];
+@endphp
+@foreach ($leadingProducts as $p)
+<a href="/products/{{ \Illuminate\Support\Str::slug($p['n']) }}" class="card" style="display:block;background:#fff;border:1px solid #EBDDE1;border-radius:20px;overflow:hidden"><div style="height:200px;background:#F9EBEF"><img src="/images/products/{{ $p['img'] }}" alt="{{ $p['n'] }}" style="width:100%;height:100%;object-fit:cover;display:block"></div><div style="padding:20px"><div style="font-size:12px;font-weight:600;color:#B3305A">{{ $p['c'] }}</div><div style="font-family:Sora;font-weight:600;font-size:20px;margin:6px 0 4px">{{ $p['n'] }}</div><div style="font-size:14px;color:#5A4E50">{{ $p['f'] }}</div></div></a>
 @endforeach
 </div>
 </div>
